@@ -2,7 +2,16 @@
 
 <div align="center">
 
-![Winsnip Validator](https://github.com/Winsnip-Validator/.github/blob/main/assets/banner.png?raw=true)
+```
+██╗    ██╗██╗███╗   ██╗███████╗███╗   ██╗██╗██████╗ 
+██║    ██║██║████╗  ██║██╔════╝████╗  ██║██║██╔══██╗
+██║ █╗ ██║██║██╔██╗ ██║███████╗██╔██╗ ██║██║██████╔╝
+██║███╗██║██║██║╚██╗██║╚════██║██║╚██╗██║██║██╔═══╝ 
+╚███╔███╔╝██║██║ ╚████║███████║██║ ╚████║██║██║     
+ ╚══╝╚══╝ ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═══╝╚═╝╚═╝     
+                                                    
+            VALIDATOR SERVICES
+```
 
 **🔥 Professional Blockchain Validator Services from Malaysia 🇲🇾**
 
