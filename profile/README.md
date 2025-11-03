@@ -15,11 +15,34 @@
 
 **🔥 Professional Blockchain Validator Services from Malaysia 🇲🇾**
 
-[![Validators](https://img.shields.io/badge/Active_Validators-3+-success?style=for-the-badge)](https://github.com/Winsnip-Validator)
-[![Uptime](https://img.shields.io/badge/Uptime-99.9%25-brightgreen?style=for-the-badge)](http://winsnip.xyz)
-[![Networks](https://img.shields.io/badge/Supported_Networks-Multiple-blue?style=for-the-badge)](https://github.com/Winsnip-Validator)
+<!-- Main Status Badges -->
+[![Validator Status](https://img.shields.io/badge/Status-Active_Validator-success?style=for-the-badge&logo=checkmarx)](https://github.com/Winsnip-Validator)
+[![Networks](https://img.shields.io/badge/Networks-3+_Active-blue?style=for-the-badge&logo=ethereum)](https://github.com/Winsnip-Validator)
+[![Uptime](https://img.shields.io/badge/Uptime-99.9%25+-brightgreen?style=for-the-badge&logo=statuspage)](http://winsnip.xyz)
+[![Location](https://img.shields.io/badge/Location-Malaysia_🇲🇾-red?style=for-the-badge&logo=googlemaps)](http://winsnip.xyz)
 
-[🌐 Website](http://winsnip.xyz) • [📱 Telegram](https://t.me/winsnip) • [🐦 Twitter](https://x.com/winsnip) • [📧 Email](mailto:winsnip.official@gmail.com)
+<!-- Network Specific Badges -->
+[![Axone](https://img.shields.io/badge/Axone-Active-purple?style=flat-square&logo=atom)](https://github.com/Winsnip-Validator/networks)
+[![PellNetwork](https://img.shields.io/badge/PellNetwork-Active-orange?style=flat-square&logo=p)](https://github.com/Winsnip-Validator/network-config)
+[![Lumera](https://img.shields.io/badge/Lumera-Active-cyan?style=flat-square&logo=l)](https://github.com/Winsnip-Validator/lumera-networks)
+
+<!-- Technology Stack Badges -->
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+
+<!-- Performance Badges -->
+[![Commission](https://img.shields.io/badge/Commission-Competitive-gold?style=flat&logo=percentage)](http://winsnip.xyz)
+[![Rewards](https://img.shields.io/badge/Rewards-Daily-green?style=flat&logo=coins)](http://winsnip.xyz)
+[![Support](https://img.shields.io/badge/Support-24/7-blue?style=flat&logo=headset)](https://t.me/winsnip)
+
+<!-- Social Media & Contact Badges -->
+[![Website](https://img.shields.io/badge/Website-winsnip.xyz-blue?style=for-the-badge&logo=internet-explorer&logoColor=white)](http://winsnip.xyz)
+[![Telegram](https://img.shields.io/badge/Telegram-Join_Chat-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/winsnip)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow_Us-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/winsnip)
+[![Email](https://img.shields.io/badge/Email-Contact_Us-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:winsnip.official@gmail.com)
 
 </div>
 
